@@ -21,7 +21,7 @@
     "express": "^4.22.2",
     "inversify": "^6.0.3",
     "inversify-express-utils": "^6.5.0",
-    "mongodb": "^7.8.0",
+    "mongodb": "^7.9.0",
     "nanoid": "5.1.16",
     "parse-torrent": "^11.0.19",
     "pg": "^8.16.3",
